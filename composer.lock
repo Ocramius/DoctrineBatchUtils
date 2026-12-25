@@ -2996,16 +2996,16 @@
         },
         {
             "name": "danog/advanced-json-rpc",
-            "version": "v3.2.4",
+            "version": "v3.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/danog/php-advanced-json-rpc.git",
-                "reference": "df7d984da5d17baccb7e685cfcc40f4c0dc86984"
+                "reference": "6e44ed1719dded8c3fdc7e06db8ff30470417a3e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/danog/php-advanced-json-rpc/zipball/df7d984da5d17baccb7e685cfcc40f4c0dc86984",
-                "reference": "df7d984da5d17baccb7e685cfcc40f4c0dc86984",
+                "url": "https://api.github.com/repos/danog/php-advanced-json-rpc/zipball/6e44ed1719dded8c3fdc7e06db8ff30470417a3e",
+                "reference": "6e44ed1719dded8c3fdc7e06db8ff30470417a3e",
                 "shasum": ""
             },
             "require": {
@@ -3042,10 +3042,10 @@
             "description": "A more advanced JSONRPC implementation",
             "support": {
                 "issues": "https://github.com/danog/php-advanced-json-rpc/issues",
-                "source": "https://github.com/danog/php-advanced-json-rpc/tree/v3.2.4"
+                "source": "https://github.com/danog/php-advanced-json-rpc/tree/v3.2.5"
             },
-            "time": "2026-12-19T13:54:27+00:00",
-            "published-time": "2026-12-19T15:00:09+00:00"
+            "time": "2026-12-23T09:40:28+00:00",
+            "published-time": "2026-12-23T09:42:01+00:00"
         },
         {
             "name": "daverandom/libdns",
@@ -6787,16 +6787,16 @@
         },
         {
             "name": "spatie/array-to-xml",
-            "version": "3.4.10",
+            "version": "3.4.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/array-to-xml.git",
-                "reference": "7c65e288dca42a37ee70a3a8e35fd6fa7da98a94"
+                "reference": "8a7a958e2789d2c283879a4d49da4b479a7f82a6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/array-to-xml/zipball/7c65e288dca42a37ee70a3a8e35fd6fa7da98a94",
-                "reference": "7c65e288dca42a37ee70a3a8e35fd6fa7da98a94",
+                "url": "https://api.github.com/repos/spatie/array-to-xml/zipball/8a7a958e2789d2c283879a4d49da4b479a7f82a6",
+                "reference": "8a7a958e2789d2c283879a4d49da4b479a7f82a6",
                 "shasum": ""
             },
             "require": {
@@ -6839,7 +6839,7 @@
                 "xml"
             ],
             "support": {
-                "source": "https://github.com/spatie/array-to-xml/tree/3.4.10"
+                "source": "https://github.com/spatie/array-to-xml/tree/3.4.11"
             },
             "funding": [
                 {
@@ -6851,8 +6851,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-17T09:39:01+00:00",
-            "published-time": "2026-12-17T09:43:20+00:00"
+            "time": "2026-12-23T10:10:31+00:00",
+            "published-time": "2026-12-23T10:13:05+00:00"
         },
         {
             "name": "squizlabs/php_codesniffer",
@@ -7476,16 +7476,16 @@
         },
         {
             "name": "vimeo/psalm",
-            "version": "6.21.5",
+            "version": "6.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "50b1ef4fdac7d0a092a1fcea2e46bf4974b932bf"
+                "reference": "9466be608a27921d637c5c743d73574926c65bee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/50b1ef4fdac7d0a092a1fcea2e46bf4974b932bf",
-                "reference": "50b1ef4fdac7d0a092a1fcea2e46bf4974b932bf",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/9466be608a27921d637c5c743d73574926c65bee",
+                "reference": "9466be608a27921d637c5c743d73574926c65bee",
                 "shasum": ""
             },
             "require": {
@@ -7590,8 +7590,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-12T21:08:00+00:00",
-            "published-time": "2026-12-12T22:28:55+00:00"
+            "time": "2026-12-23T17:32:28+00:00",
+            "published-time": "2026-12-23T18:30:10+00:00"
         },
         {
             "name": "webmozart/assert",
